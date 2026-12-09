@@ -16,8 +16,6 @@
 # Mono auto generated files
 mono_crash.*
 
-Environment.props
-
 # Build results
 [Dd]ebug/
 [Dd]ebugPublic/
@@ -368,7 +366,15 @@ FodyWeavers.xsd
 
 # not the libraries folder
 !libraries/*
-.idea/
 
 # not the valheim path file
 Environment.props
+
+# JetBrains
+.idea/
+
+# VSCode
+.vscode/
+
+# Agent Skills
+.agents/
