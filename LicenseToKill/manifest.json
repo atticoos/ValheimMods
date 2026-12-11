@@ -1,0 +1,8 @@
+{
+  "name": "LicenseToKill",
+  "version_number": "1.1.0",
+  "author": "ComfyMods",
+  "description": "Prevents skill drain from a PVP death.",
+  "website_url": "https://github.com/atticoos/ValheimMods/tree/master/LicenseToKill",
+  "dependencies": [ "denikson-BepInExPack_Valheim-5.4.2202" ]
+}
